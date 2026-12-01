@@ -28,7 +28,7 @@ Text2SQL is an interactive Streamlit application that allows users to query CSV 
 1. Clone the repository:
 
    ```
- 
+    git clone https://github.com/Viveksingh251/text2sql.git
    ```
 2. Install the required Python packages:
 
